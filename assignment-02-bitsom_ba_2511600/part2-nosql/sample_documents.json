@@ -1,0 +1,37 @@
+[
+  {
+    "product_id": 101,
+    "name": "Laptop",
+    "category": "Electronics",
+    "price": 55000,
+    "brand": "Dell",
+    "specs": {
+      "ram": "16GB",
+      "storage": "512GB SSD",
+      "processor": "i7"
+    },
+    "warranty_years": 2
+  },
+  {
+    "product_id": 102,
+    "name": "T-Shirt",
+    "category": "Clothing",
+    "price": 999,
+    "brand": "Nike",
+    "size": ["S", "M", "L"],
+    "material": "Cotton",
+    "color": "Black"
+  },
+  {
+    "product_id": 103,
+    "name": "Milk",
+    "category": "Groceries",
+    "price": 60,
+    "brand": "Amul",
+    "expiry_date": "2025-01-01",
+    "nutrition": {
+      "calories": 150,
+      "protein": "8g"
+    }
+  }
+]
